@@ -1,0 +1,102 @@
+{
+  "items": [
+    {
+      "id": "riftbloom_plant",
+      "name": "Riftbloom",
+      "type": "plant",
+      "image": "../pngs/RIFTBLOOM.png",
+      "drops": [
+        { "id": "riftbloom_seed", "count": 1 },
+        { "id": "rusty_dust", "count": 1 },
+        { "id": "shifting_fibers", "count": 1 }
+      ]
+    },
+    {
+      "id": "riftbloom_seed",
+      "name": "RIFTBLOOM SEED",
+      "type": "component",
+      "image": "../pngs/RIFTBLOOM SEED.png"
+    },
+    {
+      "id": "rusty_dust",
+      "name": "RUSTY DUST",
+      "type": "component",
+      "image": "../pngs/RUSTY DUST.png"
+    },
+    {
+      "id": "shifting_fibers",
+      "name": "SHIFTING FIBERS",
+      "type": "component",
+      "image": "../pngs/SHIFTING FIBERS.png"
+    },
+    {
+      "id": "rot_rot",
+      "name": "ROT ROT",
+      "type": "component",
+      "image": "../pngs/ROT.png"
+    },
+    {
+      "id": "rustic_compound",
+      "name": "RUSTIC COMPOUND",
+      "type": "product",
+      "image": "../pngs/RUSTIC COMPOUND.png"
+    },
+    {
+      "id": "large_rust_crystal",
+      "name": "LARGE RUST CRYSTAL",
+      "type": "component",
+      "image": "../pngs/LARGE RUST CRYSTAL.png"
+    },
+    {
+      "id": "small_rust_crystal",
+      "name": "SMALL RUST CRYSTAL",
+      "type": "component",
+      "image": "../pngs/SMALL RUST CRYSTAL.png"
+    },
+    {
+      "id": "hammer",
+      "name": "HAMMER",
+      "type": "tool",
+      "image": "../pngs/HAMMER.png"
+    },
+    {
+      "id": "neutral_essence",
+      "name": "NEUTRAL ESSENCE",
+      "type": "component",
+      "image": "../pngs/NEUTRAL ESSENCE.png"
+    },
+    {
+      "id": "eternal_essence_ash",
+      "name": "ETERNAL ESSENCE ASH",
+      "type": "product",
+      "image": "../pngs/eternal essence ash.png"
+    },
+    {
+      "id": "arclight_furnace",
+      "name": "ARCLIGHT FURNACE",
+      "type": "station",
+      "image": "../pngs/arclight furnace.png"
+    }
+    ,
+    {
+      "id": "arcanus",
+      "name": "ARCANUS",
+      "type": "product",
+      "image": "../pngs/ARCANUS.png"
+    }
+    ,
+    {
+      "id": "parchment",
+      "name": "PARCHMENT",
+      "type": "component",
+      "image": "../pngs/PARCHMENT.png"
+    },
+    {
+      "id": "runic_scroll_1",
+      "name": "RUNIC SCROLL 1",
+      "type": "product",
+      "image": "../pngs/RUNIC SCROLL 1.png"
+    }
+  ]
+}
+

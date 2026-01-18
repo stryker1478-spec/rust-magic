@@ -1,0 +1,67 @@
+{
+  "recipes": [
+    {
+      "id": "rustic_compound",
+      "name": "RUSTIC COMPOUND",
+      "components": [
+        { "id": "rusty_dust", "count": 2 },
+        { "id": "shifting_fibers", "count": 2 },
+        { "id": "rot_rot", "count": 1 }
+      ],
+      "time_seconds": 0,
+      "output_count": 1,
+      "image": "../pngs/RUSTIC COMPOUND.png"
+    },
+    {
+      "id": "split_large_rust_crystal",
+      "name": "Split Large Rust Crystal",
+      "components": [
+        { "id": "large_rust_crystal", "count": 1 }
+      ],
+      "tool": { "id": "hammer", "consumed": false },
+      "station": "crafting_grid",
+      "time_seconds": 2,
+      "output": { "id": "small_rust_crystal", "count": 2 },
+      "image": "../pngs/LARGE RUST CRYSTAL.png"
+    }
+    ,
+    {
+      "id": "eternal_essence_ash_from_rustic",
+      "name": "Eternal Essence Ash",
+      "components": [
+        { "id": "rustic_compound", "count": 1 },
+        { "id": "neutral_essence", "count": 9 }
+      ],
+      "station": "arclight_furnace",
+      "time_seconds": 6,
+      "output": { "id": "eternal_essence_ash", "count": 2 },
+      "image": "../pngs/eternal essence ash.png"
+    }
+    ,
+    {
+      "id": "arcanus",
+      "name": "ARCANUS",
+      "components": [
+        { "id": "small_rust_crystal", "count": 2 },
+        { "id": "rustic_compound", "count": 1 },
+        { "id": "eternal_essence_ash", "count": 4 }
+      ],
+      "time_seconds": 12,
+      "output": { "id": "arcanus", "count": 1 },
+      "image": "../pngs/ARCANUS.png"
+    }
+    ,
+    {
+      "id": "runic_scroll_1",
+      "name": "RUNIC SCROLL 1",
+      "components": [
+        { "id": "parchment", "count": 2 },
+        { "id": "rustic_compound", "count": 1 },
+        { "id": "arcanus", "count": 3 }
+      ],
+      "time_seconds": 8,
+      "output": { "id": "runic_scroll_1", "count": 1 },
+      "image": "../pngs/RUNIC SCROLL 1.png"
+    }
+  ]
+}

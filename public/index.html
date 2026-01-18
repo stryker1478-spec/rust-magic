@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rust Magic Calculator — Items</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input id="search" type="search" placeholder="Search items..." autofocus>
+  <div class="container">
+    <h1>Rust Magic Calculator</h1>
+    <div style="display:flex;gap:12px;align-items:center;justify-content:center;margin-bottom:12px;">
+      <button id="addRecipeBtn">Add Recipe</button>
+      <button id="exportBtn">Export Data</button>
+    </div>
+    <div id="items" class="items-grid"></div>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content" id="modalContent">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
